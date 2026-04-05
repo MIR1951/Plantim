@@ -1,0 +1,75 @@
+# =========================================
+# Android
+# =========================================
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Built application files
+/build/
+app/build/
+
+# Gradle files
+.gradle/
+gradle-wrapper.jar
+gradlew
+gradlew.bat
+
+# *.iml files
+*.iml
+
+# Local configuration (API keys — HECH QACHON push qilmang!)
+local.properties
+*.keystore
+*.jks
+
+# =========================================
+# Android Studio / IntelliJ IDEA
+# =========================================
+/.idea/
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/.name
+.idea/compiler.xml
+.idea/copyright/
+.idea/deploymentTargetDropDown.xml
+.idea/gradle.xml
+.idea/migrations.xml
+.idea/runConfigurations/
+
+# =========================================
+# Native build
+# =========================================
+.externalNativeBuild/
+.cxx/
+obj/
+
+# =========================================
+# Testing
+# =========================================
+captures/
+lint/
+test-results/
+coverage/
+
+# =========================================
+# macOS
+# =========================================
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+
+# =========================================
+# Logs va boshqalar
+# =========================================
+*.log
+*.tmp
+*.temp
+proguard/
